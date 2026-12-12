@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hola, soy Nazarena 👋
 
-<!--
-**nazmax-2001/nazmax-2001** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante avanzada de **Ciencia de Datos** (FIUNER – UNER) y tesista de Ciencia Política.
+Me gusta encontrar errores, ordenar datos desprolijos y automatizar lo que se hace a mano.
 
-Here are some ideas to get you started:
+🔎 **Busco mi primera experiencia en IT**: soporte, QA, data entry o análisis de datos.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Herramientas
+
+Python (pandas) · SQL · R · Excel / Google Sheets · Power BI · Git
+
+## 📂 Proyectos destacados
+
+🔄 **Migración de eventos**: validación y limpieza de registros de Google Sheets para cargarlos en una base de datos nueva.
+
+📊 **Tableros de la intranet de MiradorTEC**: eventos, coworking y mediciones de red, generados en Python y publicados con GitHub Pages.
+
+🗺️ **Mapa de circuitos**: seguimiento de convenios por localidad en un mapa interactivo (folium).
+
+🗃️ **TP Bases de Datos – IMDB**: modelado y consultas SQL.
+
+## 📫 Contacto
+
+maximo.svt@gmail.com · Paraná, Entre Ríos, Argentina
