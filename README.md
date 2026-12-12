@@ -5,7 +5,7 @@ Estudiante avanzada de **Ciencia de Datos** (FIUNER – UNER) y tesista de Cienc
 
 ##  Herramientas
 
-Python (pandas) · SQL · R · Excel / Google Sheets · Power BI · Git
+Python (pandas) · SQL · R · Excel / Google Sheets · Power BI · Git · Conocimientos en machine learning (regresión, clasificación, clustering y redes neuronales) 
 
 ## Proyectos destacados
 
